@@ -1,0 +1,14 @@
+[data-theme='ivory'] {
+  /* Palette: Warm Bone & Charcoal (Minimal Sophistication) */
+  --color-bg: #f9f7f4;
+  --color-surface: #ffffff;
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #6b6b6b;
+  --color-accent: #8b1d1d;
+  --color-accent-hover: #000000;
+  --color-border: rgba(0, 0, 0, 0.08);
+  --color-gold: #a17c38;
+
+  --shadow-subtle: 0 10px 40px rgba(0, 0, 0, 0.05);
+  --overlay-bg: rgba(249, 247, 244, 0.95);
+}

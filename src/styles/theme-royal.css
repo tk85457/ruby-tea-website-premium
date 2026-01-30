@@ -1,0 +1,14 @@
+[data-theme='royal'] {
+  /* Palette: Deep Crimson & Gold (The Brand's Heart) */
+  --color-bg: #1a0a0a;
+  --color-surface: #2d1414;
+  --color-text-primary: #fdf5f5;
+  --color-text-secondary: #c29d9d;
+  --color-accent: #8b1d1d;
+  --color-accent-hover: #b92e2e;
+  --color-border: rgba(139, 29, 29, 0.2);
+  --color-gold: #c5a059;
+
+  --shadow-subtle: 0 10px 40px rgba(0, 0, 0, 0.4);
+  --overlay-bg: rgba(26, 10, 10, 0.95);
+}
