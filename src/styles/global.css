@@ -1,0 +1,42 @@
+@import './variables.css';
+@import './theme-royal.css';
+@import './theme-ivory.css';
+
+/* CSS Reset - Lean & Deliberate */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  min-height: 100%;
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.8s cubic-bezier(0.16, 1, 0.3, 1), color 0.5s ease;
+  overflow-x: hidden;
+}
+
+ul { list-style: none; }
+a { text-decoration: none; color: inherit; transition: var(--transition-fast); }
+button { border: none; background: none; cursor: pointer; font: inherit; }
+img { max-width: 100%; height: auto; display: block; }
+
+/* Global Typography Classes */
+.h1 { font-family: var(--font-serif); font-size: var(--text-3xl); font-weight: 400; line-height: 1.1; letter-spacing: -0.03em; }
+.h2 { font-family: var(--font-serif); font-size: var(--text-2xl); font-weight: 400; line-height: 1.2; }
+.caption { font-size: var(--text-xs); text-transform: uppercase; letter-spacing: 0.2em; color: var(--color-text-secondary); font-weight: 700; }
+.container { max-width: var(--container-max); margin: 0 auto; padding: 0 var(--spacing-md); }
+
+/* Utility Sections */
+.section-padding { padding: var(--spacing-xl) 0; }
+@media (max-width: 768px) {
+  :root {
+    --text-3xl: 3rem;
+    --text-2xl: 2.25rem;
+    --spacing-xl: 4rem;
+  }
+}
